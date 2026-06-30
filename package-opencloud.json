@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "@opencloud-eu/extension-sdk": "^7.0.0",
+    "@opencloud-eu/extension-sdk": "7.1.2",
     "@opencloud-eu/prettier-config": "^1.0.0",
     "sass-embedded": "^1.99.0"
   },
